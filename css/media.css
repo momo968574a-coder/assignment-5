@@ -1,0 +1,58 @@
+/* ---------- Tablet ---------- */
+@media (max-width: 991px) {
+  .ga-navbar .navbar-collapse { padding-top: 16px; }
+
+  .ga-hero { padding: 48px 0; }
+  .ga-stat-card { left: 16px; }
+
+  .section-title { font-size: 34px; }
+  .section-subtitle { font-size: 28px; margin-bottom: 40px; }
+  .section-text { margin-bottom: 40px; }
+
+  .game-card { height: 240px; }
+  .service-card h4 { font-size: 18px; }
+
+  .contact-section { padding: 70px 0; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+  .ga-hero-text { font-size: 15px; }
+  .ga-btn-lg { padding: 12px 20px; }
+
+  .games-section { padding: 60px 0; }
+  .wwd-section { padding: 20px 0 60px; }
+  .team-section { padding: 20px 0 60px; }
+
+  .section-title { font-size: 28px; }
+  .section-subtitle { font-size: 22px; }
+  .section-label::before,
+  .section-label::after { width: 40px; }
+
+  .game-card { height: 220px; }
+
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  .service-card { padding: 12px; }
+  .service-card h4 { font-size: 15px; }
+
+  .team-info { left: 12px; bottom: 12px; right: 32px; }
+  .team-info h3 { font-size: 14px; }
+  .team-role { font-size: 10px; }
+  .team-info small { font-size: 9px; }
+  .team-tag { right: 8px; bottom: 14px; font-size: 10px; }
+
+  .logos-track img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .form-card { padding: 24px 18px; }
+  .info-card { padding: 20px 18px; }
+
+  .footer-bottom { flex-direction: column; }
+}
